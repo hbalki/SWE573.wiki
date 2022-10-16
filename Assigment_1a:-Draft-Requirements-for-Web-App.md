@@ -1,6 +1,6 @@
 # Req1
 ## Functional
-> __ The web app system shall be available in English. __
+> __The web app system shall be available in English.__
 
 # Req2
 ## Non Functional (Interface)
