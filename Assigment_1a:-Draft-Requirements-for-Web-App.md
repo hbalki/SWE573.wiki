@@ -1,8 +1,8 @@
 ## Req1
-> __The web app system shall be available in English.__
+> The web app system shall be available in English.
 
 ## Req2
-> __The web app system shall be available in local languages.__
+> The web app system shall be available in local languages.
 
 ## Req3
 > The web app system shall be coded in JS
