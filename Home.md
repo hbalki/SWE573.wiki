@@ -4,7 +4,7 @@
 > Some useful introductory git commands
 > GitHub
 > Some GitHub features
-# Some GitHub features
+> Wikidata
 > Introduction
 > Why is it used for?
 > WikiData Query Service
