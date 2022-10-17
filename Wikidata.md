@@ -1,5 +1,3 @@
-# Wikidata
-
 ## Introduction
 
 Wikidata is a free and open knowledge base that can be read and edited by both humans and machines. It is a central repository of structured data that can be used by Wikipedia and its sister projects to power their features. It is also used by many other sites and services beyond Wikipedia. Wikidata acts as central storage for the structured data of its Wikimedia sister projects including Wikipedia, Wikivoyage, Wiktionary, Wikisource, and others. Wikidata also provides support to many other sites and services beyond Wikimedia projects. All the data on the WikiData is free and open to use. It is a great source of data for machine learning and data science projects. It is also a great source of data for data visualization projects.
