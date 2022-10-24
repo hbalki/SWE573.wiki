@@ -12,7 +12,9 @@
 # Assignment_1b: Elicitation Questions
 # Assignment_1c: User Scenario
 > User Scenario of Web App
+# Creating A Mockup App
 # Weekly Progress
-> Week 1 - 11.10.2022
-> Week 2 - 16.10.2022
+> Week 1 - 04.10.2022
+> Week 2 - 11.10.2022
+> Week 3 - 18.10.2022
 
