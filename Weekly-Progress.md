@@ -206,7 +206,7 @@ td
 
 Type | Estimated Time   (hr) | Real Time (hr) | Task
 -- | -- | -- | --
-Documentation | 1 | 1 | Creating a Mockup App
+Documentation | 2 | 3 | Creating a Mockup App
 
 TOTAL | 5 | 5 |  
 
