@@ -27,10 +27,11 @@
 ![image](https://user-images.githubusercontent.com/72913470/200049029-98ccf7bb-536a-4fef-bfd0-0294a39bf4b0.png)
 
 ## SHARE
-![image](https://user-images.githubusercontent.com/72913470/200049236-f7cfd7a5-31c7-4663-b64a-dae6e968449a.png)
+![image](https://user-images.githubusercontent.com/72913470/200054770-47362bd9-4a70-4697-bcba-a4a23febeee6.png)
 
 ## ADD A NEW CONTENT
-![image](https://user-images.githubusercontent.com/72913470/200049294-135e52df-e6ad-47fd-baca-3ab2f16e9cce.png)
+![image](https://user-images.githubusercontent.com/72913470/200054824-3b563577-6cfe-4301-a09a-54dfa6acb2f1.png)
+
 
 
 
