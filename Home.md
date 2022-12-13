@@ -1,7 +1,8 @@
 # Welcome to the SWE573 Homepage! 
-## This is my project page for the SWE 573 project, supervised by [Suzan Üsküdarlı](https://github.com/uskudarli). Current pages:
 
-`Navigator`
+This is my project page for the SWE 573 project, supervised by [Suzan Üsküdarlı](https://github.com/uskudarli). Current pages:
+
+
 * [Git Handbook](https://github.com/hbalki/SWE573/wiki/Git-Handbook)
 * [Git Research](https://github.com/hbalki/SWE573/wiki/Git-Research)
 * [Wikidata](https://github.com/hbalki/SWE573/wiki/Wikidata)
