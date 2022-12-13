@@ -1,6 +1,6 @@
 # InsideMyBrain
 
-> The mockup study of an application that will enable to save, easily find share, and organize content was done as follows.
+The mockup study of an application that will enable to save, easily find share, and organize content was done as follows.
 
 ## LOGIN
 ![image](https://user-images.githubusercontent.com/72913470/200047933-6e2a173a-7a89-4da5-9ce0-9480f9648209.png)
