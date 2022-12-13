@@ -1,14 +1,13 @@
 # Welcome to the SWE573 Homepage! # 
 This is my project page for the SWE 573 project, supervised by [Suzan Üsküdarlı](https://github.com/uskudarli). Current pages:
-* [Git Handbook]
-* [Wikidata]
-* [Weekly Reports]
-* [Requirements]
-* [Mockup]
-* [Project management]
-* [UML diagram]
-* [API and Documentation]
-* [Test Scenarios]
+* [Git Handbook](https://github.com/hbalki/SWE573/wiki/Git-Handbook)
+* [Git Research](https://github.com/hbalki/SWE573/wiki/Git-Research)
+* [Wikidata](https://github.com/hbalki/SWE573/wiki/Wikidata)
+* [User Scenario](https://github.com/hbalki/SWE573/wiki/User-Scenario)
+* [Elicitation Questions](https://github.com/hbalki/SWE573/wiki/Elicitation-Questions)
+* [Requirements](https://github.com/hbalki/SWE573/wiki/Requirements)
+* [Mockup](https://github.com/hbalki/SWE573/wiki/Mockup-App)
+* [Weekly Reports](https://github.com/hbalki/SWE573/wiki/Weekly-Progress)
 
 
 # Milestones # 
