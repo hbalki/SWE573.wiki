@@ -1,4 +1,13 @@
+## Table of Content:
+1- Glossary
 
+2- Requirements
+
+
+### 1- Glossary
+
+
+### 2- Requirements
 1. The web app system shall be available in English.
 
 2. The web app system shall be available in local languages.
