@@ -1,4 +1,4 @@
-### [Welcome to the SWE573 Homepage!](https://github.com/hbalki/SWE573/wiki/Home/)
+# Welcome to the SWE573 Homepage! # 
 
 # Git Research
 > What is git?
