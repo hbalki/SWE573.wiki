@@ -1,4 +1,4 @@
-1. # Welcome to the SWE573 Homepage! # 
+# Welcome to the SWE573 Homepage! # 
 This is my project page for the SWE 573 project, supervised by [Suzan Üsküdarlı](https://github.com/uskudarli). Current pages:
 * [Git Handbook]
 * [Wikidata]
