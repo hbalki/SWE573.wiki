@@ -1,3 +1,5 @@
+### [Welcome to the SWE573 Homepage!](https://github.com/hbalki/SWE573/wiki/Home/)
+
 # Git Research
 > What is git?
 > Branching and Merging
