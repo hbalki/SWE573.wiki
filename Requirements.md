@@ -1,11 +1,11 @@
 ## A. Functional Requirements
-    ### A.1 Registration
+### A.1 Registration
       1. Users shall be able to register using e-mail address.
       2. Users should confirm their e-mail addresses.
       3	Users shall provide a secure password which is longer than 8 characters and includes one uppercase or one special character.
       4	Users shall have unique username.
 
-    ### 2-User
+### 2-User
      1	Users shall be able to login in with their e-mails and passwords.
      2	Users shall be able to reset their passwords if they forget password or enter wrong passwords for three times.
      3	Users shall be able to have and edit their own profile pages.
