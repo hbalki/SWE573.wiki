@@ -5,7 +5,7 @@
       3. Users shall provide a secure password which is longer than 8 characters and includes one uppercase or one special character.
       4. Users shall have unique username.
 
-### 2-User
+### A.2 User
       1. Users shall be able to login in with their e-mails and passwords.
       2. Users shall be able to reset their passwords if they forget password or enter wrong passwords for three times.
       3. Users shall be able to have and edit their own profile pages.
@@ -27,22 +27,23 @@
      19. If user does not complete task in time, then the web app shall send notification to user.
 
 ## B. Non-Functional Requirements
-    ### B.1 Infrastructure
-      1 Django shall be used as framework.
-      2	By following MVT design pattern, the data of users and learning spaces shall be stored and retrieved by model.
-      3	By following MVT design pattern, the display of the learning space platform shall be rendered by template.
-      4	By following MVT design pattern, business logics for feedback mechanism shall be placed in view.
-      5	By following MVT design pattern, view shall respond HTTP requests.
-      6	The platform language shall be English.
-      7	The platform shall support Mozilla and Chrome browsers.
 
-    ### B.2 Data Storage
-      1 Relational database shall be used to store users’ data.
-      2 Relational database shall be used to store the data of collaborative spaces.
+### B.1 Infrastructure
+      1. Django shall be used as framework.
+      2. By following MVT design pattern, the data of users and learning spaces shall be stored and retrieved by model.
+      3. By following MVT design pattern, the display of the learning space platform shall be rendered by template.
+      4. By following MVT design pattern, business logics for feedback mechanism shall be placed in view.
+      5. By following MVT design pattern, view shall respond HTTP requests.
+      6. The platform language shall be English.
+      7. The platform shall support Mozilla and Chrome browsers.
 
-    ### B.3	Security & Privacy
-      1	The platform shall not allow the users to manipulate the data of other users.
-      2	Users shall agree to Terms of Service and Privacy Policy which complies with KVKK and GDPR.
+### B.2 Data Storage
+      1. Relational database shall be used to store users’ data.
+      2. Relational database shall be used to store the data of collaborative spaces.
+
+### B.3 Security & Privacy
+      1. The platform shall not allow the users to manipulate the data of other users.
+      2. Users shall agree to Terms of Service and Privacy Policy which complies with KVKK and GDPR.
 
       
 
